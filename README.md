@@ -41,6 +41,8 @@ My working thesis: **less context, better selected** — authoritative sources, 
 
 [See verified credentials and learning →](CREDENTIALS.md)
 
+Participant in the [W3C AI Agent Protocol Community Group](https://www.w3.org/community/agentprotocol/).
+
 ## Writing, speaking & connecting
 
 I write **Cereja Flamejante**, work across marketing, UX and technology, and share what I learn about knowledge systems and agentic workflows.
