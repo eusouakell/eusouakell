@@ -25,6 +25,7 @@ discipline to the knowledge and boundaries AI agents need to work reliably.
 **Human decision gates:** people decide where it matters
 
 `Context Engineering` · `Marketing Strategy` · `Knowledge Architecture` · `Agent Skills` · `Responsible AI`
+![Context Engineering](https://img.shields.io/badge/Context%20Engineering-Expertise) ![Marketing Strategy](https://img.shields.io/badge/Marketing%20Strategy-Expertise) ![Knowledge Architecture](https://img.shields.io/badge/Knowledge%20Architecture-Expertise) ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Expertise) ![Responsible AI](https://img.shields.io/badge/Responsible%20AI-Expertise)
 ![From thesis to evidence](assets/positioning-path.svg)
 
 ## What I'm building
