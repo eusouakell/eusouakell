@@ -1,25 +1,30 @@
 ![Kell Bonassoli — Context Engineering for Marketing & Knowledge Work](assets/context-engineering-banner.svg)
 
-# Hi, I'm Kell Bonassoli
+# Kell Bonassoli
 
-I connect **marketing strategy, UX, knowledge systems and AI agents** to make complex work easier to understand, operate and verify.
+I make complex work easier to understand, operate and verify,
+for people and for AI agents.
 
-My path runs from **communication and content design** to a question at the heart of Context Engineering:
+My work sits where marketing strategy, UX, knowledge architecture
+and agent design meet, around one question:
 
-> What should an AI agent know, trust and use — and how do we verify what it does?
+**What should an AI agent know, trust and use — and how do we verify what it does?**
 
-![Context Engineering](https://img.shields.io/badge/Context%20Engineering-7047A3?style=flat-square)
-![Marketing Strategy](https://img.shields.io/badge/Marketing%20Strategy-B63655?style=flat-square)
-![Knowledge Architecture](https://img.shields.io/badge/Knowledge%20Architecture-7047A3?style=flat-square)
-![Agent Skills](https://img.shields.io/badge/Agent%20Skills-B63655?style=flat-square)
-![Responsible AI](https://img.shields.io/badge/Responsible%20AI-7047A3?style=flat-square)
+### From communication to context
+I started in communication and content design, shaping how people
+find, understand and act on information. Today I apply the same
+discipline to the knowledge and boundaries AI agents need to work reliably.
+### Working thesis: less context, better selected
 
-## From communication to context
+**Authoritative sources:** the agent knows where truth lives
 
-I started by shaping how people **find, understand and use information**. Today, I apply that same discipline to the knowledge and boundaries AI agents need to work reliably.
+**Clear routing:** the right knowledge reaches the right task
 
-My working thesis: **less context, better selected** — authoritative sources, clear routing, inspectable evidence and human decision gates.
+**Inspectable evidence:** every answer can be traced and checked
 
+**Human decision gates:** people decide where it matters
+
+`Context Engineering` · `Marketing Strategy` · `Knowledge Architecture` · `Agent Skills` · `Responsible AI`
 ![From thesis to evidence](assets/positioning-path.svg)
 
 ## What I'm building
